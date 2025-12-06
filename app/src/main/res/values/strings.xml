@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Studio Scroller</string>
+    
+    <string-array name="fonts">
+        <item>English (Clean)</item>
+        <item>English (Serif)</item>
+        <item>Urdu (Nastaleeq)</item>
+    </string-array>
+    
+    <string-array name="fonts_values">
+        <item>modern</item>
+        <item>serif</item>
+        <item>urdu</item>
+    </string-array>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_editor"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="Editor"
+            android:iconTint="#db2777" />
+        <item
+            android:id="@+id/nav_saved_texts"
+            android:icon="@android:drawable/ic_menu_save"
+            android:title="Saved Texts"
+            android:iconTint="#db2777" />
+    </group>
+    <item android:title="Other">
+        <menu>
+            <item
+                android:id="@+id/nav_about"
+                android:icon="@android:drawable/ic_menu_info_details"
+                android:title="About"
+                android:iconTint="#666666" />
+        </menu>
+    </item>
+</menu>

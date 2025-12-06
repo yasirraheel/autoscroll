@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="pink">#db2777</color>
+    <color name="purple">#9c1763</color>
+    <color name="gray_900">#1a1a1a</color>
+    <color name="gray_800">#2a2a2a</color>
+    <color name="gray_700">#333333</color>
+    <color name="gray_600">#444444</color>
+    <color name="gray_500">#666666</color>
+    <color name="gray_400">#999999</color>
+    <color name="gray_200">#cccccc</color>
+</resources>
